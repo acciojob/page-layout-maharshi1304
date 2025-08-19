@@ -13,6 +13,7 @@ const App = () => {
            </header>
          }
 
+          <p> This is the content of my website. </p>
         footer={
            <footer>
                <p>@ 2023 My website. All rights reserved.</p>
@@ -20,8 +21,7 @@ const App = () => {
         }
      >
     </pageLayout>
-    
-    <p> This is the content of my website. </p>
+  
     </div>
   )
 }
